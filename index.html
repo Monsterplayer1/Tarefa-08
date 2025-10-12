@@ -485,4 +485,32 @@ drawParticles();
             const content = document.getElementById('accordionContentExtras');
             content.style.display = content.style.display === 'none' ? 'block' : 'none';
           };
+
+        </script>
+        
+        // Modal interatividade
+
+        <script>
+        // Modal interatividade
+        const modal = document.getElementById('meuModal');
+        const btnAbrirModal = document.getElementById('btnAbrirModal');
+        const spanFechar = document.getElementsByClassName('fechar-modal')[0];
+        btnAbrirModal.onclick = () => modal.style.display = 'block';
+        spanFechar.onclick = () => modal.style.display = 'none';
+        window.onclick = (event) => {
+            if(event.target == modal) modal.style.display = 'none';
+        };
+        </script>
+        // Tons sóbrios para partículas
+        <script>
+        // Quiz interatividade
+        document.querySelectorAll('.quiz-btn').forEach((btn, index) => {
+            btn.onclick = () => {
+                const feedback = document.getElementById(`feedback${index+1}`);
+                const correta = (index === 0 && btn.dataset.resposta === 'css') ||
+                                (index === 1 && btn.dataset.resposta === 'a');
+                feedback.textContent = correta ? 'Correto! 🎉' : 'Errado. Tente novamente.';
+                feedback.style.color = correta ? '#10b981' : '#ef4444';
+            };
+        });
         </script>
