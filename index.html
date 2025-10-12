@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Interativo com JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="particles-bg" style="background:#f7f7f7; position:fixed; top:0; left:0; width:100vw; height:100vh; z-index:0;"></div>
+
+    <!-- Sidebar Menu -->
+    <nav id="sidebar" class="sidebar">
+        <button id="btnSidebarClose" class="sidebar-close">&times;</button>
+        <ul>
+            <li><a href="#essenciais" class="link-scroll">Essenciais</a></li>
+            <li><a href="#interatividade" class="link-scroll">Interatividade</a></li>
+            <li><a href="#utilidades" class="link-scroll">Utilidades</a></li>
+            <li><a href="#quiz" class="link-scroll">Quiz</a></li>
+            <li><a href="#galeria" class="link-scroll">Galeria</a></li>
+            <li><a href="#extras" class="link-scroll">Extras</a></li>
+        </ul>
+    </nav>
+    <button id="btnSidebarOpen" class="sidebar-open">
+        <span></span><span></span><span></span>
+    </button>
+
+    <header class="header-main">
+        <div class="header-banner">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Banner JavaScript">
+        </div>
+        <div class="header-content">
+            <h1>Painel de Funcionalidades JavaScript</h1>
+            <p>Um projeto para demonstrar diversas interações com JS.</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Navegação removida, agora no menu lateral -->
+            <!-- Seção de Cards de Dicas Avançadas -->
+            <section class="card dicas-avancadas" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); margin-bottom:18px; color:#232946;">
+                <h2>Dicas Avançadas de JavaScript</h2>
+                <div style="display:flex; flex-wrap:wrap; gap:18px;">
+                    <div class="dica-card" style="flex:1; min-width:220px; background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Arrow Functions</h3>
+                        <p>Use <code>=&gt;</code> para funções curtas e modernas.<br><code>const soma = (a,b) =&gt; a+b;</code></p>
+                    </div>
+                    <div class="dica-card" style="flex:1; min-width:220px; background:#e0ffe0; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Desestruturação</h3>
+                        <p>Extraia valores de objetos facilmente:<br><code>const {{nome, idade}} = usuario;</code></p>
+                    </div>
+                    <div class="dica-card" style="flex:1; min-width:220px; background:#fffbe6; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Template Strings</h3>
+                        <p>Interpole variáveis com <code>`texto ${variavel}`</code>.</p>
+                    </div>
+                    <div class="dica-card" style="flex:1; min-width:220px; background:#f9fafb; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Spread Operator</h3>
+                        <p>Combine arrays facilmente:<br><code>const novo = [...arr1, ...arr2];</code></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Cards de Curiosidades -->
+            <section class="card curiosidades-js" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); margin-bottom:18px; color:#232946;">
+                <h2>Curiosidades sobre JavaScript</h2>
+                <div style="display:flex; flex-wrap:wrap; gap:18px;">
+                    <div class="curiosidade-card" style="flex:1; min-width:220px; background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Origem</h3>
+                        <p>JavaScript foi criado em apenas 10 dias por Brendan Eich em 1995.</p>
+                    </div>
+                    <div class="curiosidade-card" style="flex:1; min-width:220px; background:#ffe0e0; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Popularidade</h3>
+                        <p>É a linguagem mais usada para desenvolvimento web no mundo.</p>
+                    </div>
+                    <div class="curiosidade-card" style="flex:1; min-width:220px; background:#e0ffe0; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Versatilidade</h3>
+                        <p>JavaScript roda em navegadores, servidores, apps mobile e até IoT.</p>
+                    </div>
+                    <div class="curiosidade-card" style="flex:1; min-width:220px; background:#fffbe6; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Frameworks</h3>
+                        <p>React, Vue e Angular são frameworks populares baseados em JS.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Cards de Atalhos Úteis -->
+            <section class="card atalhos-uteis" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); margin-bottom:18px; color:#232946;">
+                <h2>Atalhos Úteis para Produtividade</h2>
+                <div style="display:flex; flex-wrap:wrap; gap:18px;">
+                    <div class="atalho-card" style="flex:1; min-width:220px; background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Ctrl + F</h3>
+                        <p>Buscar texto na página.</p>
+                    </div>
+                    <div class="atalho-card" style="flex:1; min-width:220px; background:#e0e7ff; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Ctrl + S</h3>
+                        <p>Salvar arquivo rapidamente.</p>
+                    </div>
+                    <div class="atalho-card" style="flex:1; min-width:220px; background:#e0ffe0; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Ctrl + Shift + I</h3>
+                        <p>Abrir DevTools do navegador.</p>
+                    </div>
+                    <div class="atalho-card" style="flex:1; min-width:220px; background:#fffbe6; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <h3>Ctrl + P</h3>
+                        <p>Buscar arquivos no VS Code.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Cards de Frases Inspiradoras -->
+            <section class="card frases-inspiradoras" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); margin-bottom:18px; color:#232946;">
+                <h2>Frases Inspiradoras</h2>
+                <div style="display:flex; flex-wrap:wrap; gap:18px;">
+                    <div class="frase-card" style="flex:1; min-width:220px; background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <blockquote style="font-style:italic; color:#6366f1; border-left:4px solid #6366f1; padding-left:12px;">“A prática leva à perfeição.”</blockquote>
+                    </div>
+                    <div class="frase-card" style="flex:1; min-width:220px; background:#e0ffe0; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <blockquote style="font-style:italic; color:#10b981; border-left:4px solid #10b981; padding-left:12px;">“Aprender nunca é demais.”</blockquote>
+                    </div>
+                    <div class="frase-card" style="flex:1; min-width:220px; background:#ffe0e0; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <blockquote style="font-style:italic; color:#f59e42; border-left:4px solid #f59e42; padding-left:12px;">“O sucesso é a soma de pequenos esforços repetidos dia após dia.”</blockquote>
+                    </div>
+                    <div class="frase-card" style="flex:1; min-width:220px; background:#e0e7ff; border-radius:10px; box-shadow:0 2px 8px rgba(60,60,120,0.08); padding:14px;">
+                        <blockquote style="font-style:italic; color:#6366f1; border-left:4px solid #6366f1; padding-left:12px;">“Persistência é o caminho do êxito.”</blockquote>
+                    </div>
+                </div>
+            </section>
+            <section class="card destaques-site" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); color:#232946;">
+                <h2 class="destaques-titulo">Destaques do Site</h2>
+                <div class="destaques-container">
+                    <div class="destaque-card destaque-premium">
+                        <span class="destaque-icone">
+                            <svg width="24" height="24" fill="#fff" viewBox="0 0 24 24"><path d="M12 2l2.09 6.26L20 9.27l-5 4.87L16.18 21 12 17.77 7.82 21 9 14.14l-5-4.87 5.91-1.01z"/></svg>
+                        </span>
+                        <div>
+                            <h3>Funcionalidades Premium</h3>
+                            <p>Explore recursos avançados e interativos para turbinar seu aprendizado.</p>
+                        </div>
+                    </div>
+                    <div class="destaque-card destaque-design">
+                        <span class="destaque-icone">
+                            <svg width="24" height="24" fill="#fff" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21 16.54 13.97 22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </span>
+                        <div>
+                            <h3>Design Moderno</h3>
+                            <p>Visual atraente, responsivo e com animações suaves para melhor experiência.</p>
+                        </div>
+                    </div>
+                    <div class="destaque-card destaque-conteudo">
+                        <span class="destaque-icone">
+                            <svg width="24" height="24" fill="#fff" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H7v-2h5v2zm5-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                        </span>
+                        <div>
+                            <h3>Conteúdo Exclusivo</h3>
+                            <p>Tutoriais, dicas e exemplos práticos para você dominar JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        <!-- Seção Essenciais -->
+    <section id="essenciais" class="card" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); color:#232946;">
+            <div class="feature">
+                <h3>Mudar Cor de Fundo</h3>
+                <p>Altere a cor do fundo da página entre branco e cinza claro.</p>
+                <div style="display:flex; gap:12px; align-items:center; margin-bottom:8px;">
+                    <button id="btnMudaCor">Mudar Cor</button>
+                    <button id="btnCorOriginal" style="background:#232946; color:#fff;">Cor Original</button>
+                </div>
+            </div>
+            <!-- Removido botão de mudar cor. Fonte permanece legível na cor padrão. -->
+            <h2>Essenciais</h2>
+            <p>Recursos básicos para interagir e aprender JavaScript de forma prática.</p>
+            <!-- Removido efeito de cor: apenas visual básico -->
+            <div class="feature">
+                <h3>Calculadora</h3>
+                <p>Faça cálculos simples diretamente no site.</p>
+                <input type="number" id="num1" placeholder="Número 1">
+                <select id="operador">
+                    <option value="+">+</option>
+                    <option value="-">-</option>
+                    <option value="*">*</option>
+                    <option value="/">/</option>
+                </select>
+                <input type="number" id="num2" placeholder="Número 2">
+                <button id="btnCalcular">Calcular</button>
+                <p>Resultado: <span id="resultadoCalc"></span></p>
+            </div>
+            <div class="feature">
+                <h3>Relógio Digital</h3>
+                <p>Veja o horário atual em tempo real.</p>
+                <div id="relogio" class="relogio-display">00:00:00</div>
+            </div>
+        </section>
+
+        <!-- Seção Interatividade -->
+    <section id="interatividade" class="card" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); color:#232946;">
+            <h2>Interatividade</h2>
+            <p>Ferramentas para manipular elementos e interagir com o conteúdo.</p>
+            <div class="feature">
+                <h3>Lista de Tarefas</h3>
+                <p>Adicione, filtre e gerencie suas tarefas.</p>
+                <input type="text" id="inputTarefa" placeholder="Adicionar nova tarefa">
+                <button id="btnAdicionarTarefa">Adicionar</button>
+                <ul id="listaTarefas"></ul>
+                <div style="margin-top:10px;">
+                    <label for="filtroTarefas">Filtrar:</label>
+                    <select id="filtroTarefas">
+                        <option value="todas">Todas</option>
+                        <option value="pendentes">Pendentes</option>
+                        <option value="concluidas">Concluídas</option>
+                    </select>
+                    <span style="margin-left:12px;">Total: <span id="totalTarefas">0</span></span>
+                </div>
+            </div>
+            <div class="feature">
+                <h3>Ocultar/Mostrar Imagem</h3>
+                <p>Exiba ou esconda uma imagem com um clique.</p>
+                <button id="btnToggleVisibilidade">Mostrar/Ocultar</button>
+                <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" id="imagemToggle" class="hidden" alt="AuraRGB" style="max-width:180px; border-radius:16px; box-shadow:0 2px 8px rgba(60,60,120,0.12); margin-top:12px;">
+            </div>
+        </section>
+
+        <!-- Seção Utilidades -->
+    <section id="utilidades" class="card" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); color:#232946;">
+            <h2>Utilidades</h2>
+            <p>Funcionalidades extras para facilitar o uso e aprendizado.</p>
+            <div class="feature">
+                <h3>Buscar Dados de Usuário</h3>
+                <p>Consulte dados de um usuário aleatório via API.</p>
+                <button id="btnBuscarDados">Buscar Usuário</button>
+                <div id="dadosApi"></div>
+            </div>
+            <div class="feature">
+                <h3>Janela Modal</h3>
+                <p>Abra uma janela modal para exibir informações.</p>
+                <button id="btnAbrirModal">Abrir Modal</button>
+            </div>
+            <div class="feature">
+                <h3>Contador de Caracteres</h3>
+                <p>Veja quantos caracteres ainda pode digitar.</p>
+                <textarea id="textoContador" maxlength="150" placeholder="Digite algo..."></textarea>
+                <p>Caracteres restantes: <span id="contador">150</span></p>
+            </div>
+        </section>
+
+        <!-- Seção Navegação -->
+
+        <!-- Seção Quiz -->
+    <section id="quiz" class="card" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); color:#232946;">
+            <h2>Quiz Interativo</h2>
+            <p>Teste seus conhecimentos sobre web e programação.</p>
+            <div class="feature">
+                <h3>Pergunta 1</h3>
+                <p>Qual linguagem é usada para estilizar páginas web?</p>
+                <button class="quiz-btn" data-resposta="css">CSS</button>
+                <button class="quiz-btn" data-resposta="js">JavaScript</button>
+                <button class="quiz-btn" data-resposta="html">HTML</button>
+                <p class="quiz-feedback" id="feedback1"></p>
+            </div>
+            <div class="feature">
+                <h3>Pergunta 2</h3>
+                <p>Qual elemento HTML é usado para criar um link?</p>
+                <button class="quiz-btn" data-resposta="a">&lt;a&gt;</button>
+                <button class="quiz-btn" data-resposta="div">&lt;div&gt;</button>
+                <button class="quiz-btn" data-resposta="span">&lt;span&gt;</button>
+                <p class="quiz-feedback" id="feedback2"></p>
+            </div>
+        </section>
+
+
+        <!-- Nova seção: Galeria de Imagens -->
+    <section id="galeria" class="card" style="background:#fff; border:1px solid #e5e7eb; box-shadow:0 2px 8px rgba(40,40,60,0.08); color:#232946;">
+            <h2>Galeria de Imagens</h2>
+            <div class="galeria-container">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Natureza" class="galeria-img">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Montanha" class="galeria-img">
+                <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Cidade" class="galeria-img">
+            </div>
+            <p>Explore imagens inspiradoras para estimular sua criatividade!</p>
+        </section>
+
+        <!-- Seção Extras removida, mantendo apenas o accordion abaixo -->
+    </main>
+
+    <div id="meuModal" class="modal">
+        <div class="modal-content">
+            <span class="fechar-modal">&times;</span>
+            <h2>Janela Modal</h2>
+            <p>Esta é uma janela modal de exemplo. Você pode colocar qualquer conteúdo aqui.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+<script>
+// Removido script de mudar cor. Fonte permanece legível na cor padrão.
+</script>
+    <script>
+    // Sidebar interatividade
+    const sidebar = document.getElementById('sidebar');
+    const btnSidebarOpen = document.getElementById('btnSidebarOpen');
+    const btnSidebarClose = document.getElementById('btnSidebarClose');
+    btnSidebarOpen.onclick = () => sidebar.classList.add('sidebar-ativa');
+    btnSidebarClose.onclick = () => sidebar.classList.remove('sidebar-ativa');
+    document.querySelectorAll('#sidebar .link-scroll').forEach(link => {
+        link.onclick = () => sidebar.classList.remove('sidebar-ativa');
+    });
+    </script>
+    </main>
+
+    <!-- Comentários explicativos e exemplos de boas práticas -->
+    <!--
+        Exemplo de boas práticas:
+        - Use classes CSS para reaproveitar estilos.
+        - Separe funcionalidades em funções no JavaScript.
+        - Utilize comentários para documentar o código.
+    -->
+</body>
+</html>
+    <!-- Nova seção: Depoimentos -->
+    <section class="card depoimentos">
+        <h2>Depoimentos de Usuários</h2>
+        <div class="depoimento">
+            <p>“Esse site me ajudou a aprender HTML e CSS de forma divertida!”</p>
+            <span class="badge">Ana, 28 anos</span>
+        </div>
+        <div class="depoimento">
+            <p>“As dicas e exemplos são muito práticos, recomendo para iniciantes.”</p>
+            <span class="badge">Bruno, 34 anos</span>
+        </div>
+    </section>
+                    <tr><td>Carla</td><td>22</td><td>Designer</td></tr>
+                    <tr><td>Daniel</td><td>40</td><td>Desenvolvedor</td></tr>
+                    <tr><td>Eduarda</td><td>30</td><td>Analista</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Exemplo de lista numerada -->
+        <section class="card extras-long">
+            <h2>Exemplo de Lista Numerada</h2>
+            <ol>
+                <li>Primeiro item</li>
+                <li>Segundo item</li>
+                <li>Terceiro item</li>
+                <li>Quarto item</li>
+                <li>Quinto item</li>
+            </ol>
+        </section>
+
+        
+        <script>
+                // Gerador de Componentes
+                document.getElementById('btnGerarComponente').onclick = function() {
+                    const area = document.getElementById('areaComponentes');
+                    const card = document.createElement('div');
+                    card.style.background = '#fffbe6';
+                    card.style.borderRadius = '10px';
+                    card.style.boxShadow = '0 2px 8px rgba(60,60,120,0.08)';
+                    card.style.padding = '12px 18px';
+                    card.style.marginBottom = '10px';
+                    card.innerHTML = `<strong>Componente Gerado!</strong><br>Data: ${new Date().toLocaleString()}`;
+                    area.appendChild(card);
+                };
+        
+                // LocalStorage Notas
+                const notas = document.getElementById('notasLocal');
+                const status = document.getElementById('statusNotas');
+                notas.value = localStorage.getItem('minhasNotas') || '';
+                document.getElementById('btnSalvarNotas').onclick = function() {
+                    localStorage.setItem('minhasNotas', notas.value);
+                    status.textContent = 'Salvo!';
+                    setTimeout(()=>status.textContent='',1200);
+                };
+        
+                // Atalhos de Teclado
+                document.addEventListener('keydown', function(e){
+                    if(e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'l'){
+                        document.getElementById('atalhoFeedback').textContent = 'Atalho ativado! 🎉';
+                        setTimeout(()=>document.getElementById('atalhoFeedback').textContent='',1500);
+                    }
+                });
+        
+                // Badge Dinâmica
+                document.getElementById('badgeDinamica').onclick = function(){
+                    const badge = this;
+                    badge.textContent = badge.textContent === 'Clique para mudar' ? 'Mudou! 🚀' : 'Clique para mudar';
+                    badge.style.background = badge.textContent === 'Mudou! 🚀' ? '#10b981' : '#6366f1';
+                };
+        </script>
+
+<script>
+document.getElementById('particles-bg').appendChild(canvas);
+// Partículas animadas elegantes
+const canvas = document.createElement('canvas');
+canvas.id = 'particles-canvas';
+canvas.style.position = 'fixed';
+canvas.style.top = '0';
+canvas.style.left = '0';
+canvas.style.width = '100vw';
+canvas.style.height = '100vh';
+canvas.style.zIndex = '0';
+canvas.style.pointerEvents = 'none';
+document.getElementById('particles-bg').appendChild(canvas);
+const ctx = canvas.getContext('2d');
+let w = window.innerWidth, h = window.innerHeight;
+canvas.width = w;
+canvas.height = h;
+window.addEventListener('resize',()=>{
+    w = window.innerWidth; h = window.innerHeight;
+    canvas.width = w; canvas.height = h;
+});
+// Tons sóbrios para partículas
+const palette = ['#e5e7eb', '#232946', '#1a202c', '#f5f5f7', '#3b4252'];
+const particles = Array.from({length: 32}).map(()=>({
+    x: Math.random()*w,
+    y: Math.random()*h,
+    r: 2+Math.random()*3,
+    dx: (Math.random()-0.5)*0.8,
+    dy: (Math.random()-0.5)*0.8,
+    color: palette[Math.floor(Math.random()*palette.length)]
+}));
+function drawParticles(){
+    ctx.clearRect(0,0,w,h);
+    for(const p of particles){
+        ctx.beginPath();
+        ctx.arc(p.x,p.y,p.r,0,2*Math.PI);
+        ctx.fillStyle = p.color;
+        ctx.shadowColor = p.color;
+        ctx.shadowBlur = 8;
+        ctx.globalAlpha = 0.35;
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        p.x += p.dx; p.y += p.dy;
+        if(p.x<0||p.x>w) p.dx*=-1;
+        if(p.y<0||p.y>h) p.dy*=-1;
+    }
+    requestAnimationFrame(drawParticles);
+}
+drawParticles();
+    </script>
+
+     <footer>
+        <footer>
+            <p>Tarefa 8 - 2025</p>
+        </footer>
+        <!-- Seção Extras (Accordion) -->
+        <section class="card extras-long" id="accordion-extras">
+          <button class="accordion-toggle" id="btnAccordionExtras">Exibir/ocultar extras</button>
+          <div class="accordion-content" id="accordionContentExtras" style="display:none;">
+            <section class="card extras-long" style="background:#e0e7ff; margin-bottom:12px;">
+                <h2>Dica Rápida de JavaScript</h2>
+                <p><span class="badge">Dica</span> Use <code>console.log()</code> para depurar valores no navegador.</p>
+            </section>
+            <section class="card extras-long" style="background:#f9fafb; margin-bottom:12px;">
+                <h2>Citação Motivacional</h2>
+                <blockquote style="font-style:italic; color:#6366f1; border-left:4px solid #6366f1; padding-left:12px;">“O sucesso é a soma de pequenos esforços repetidos dia após dia.”</blockquote>
+            </section>
+            <section class="card extras-long" style="background:#fffbe6; margin-bottom:12px;">
+                <h2>Componente Visual</h2>
+                <span class="badge">Novo</span>
+                <span class="label-custom">HTML5</span>
+                <span class="label-custom">CSS3</span>
+                <span class="label-custom">JS</span>
+            </section>
+            <section class="card extras-long" style="background:#e0ffe0; margin-bottom:12px;">
+                <h2>Mini Tutorial</h2>
+                <p>Para criar um botão em HTML:<br><code>&lt;button&gt;Clique aqui&lt;/button&gt;</code></p>
+            </section>
+            <section class="card extras-long" style="background:#ffe0e0; margin-bottom:12px;">
+                <h2>Curiosidade</h2>
+                <p>O JavaScript foi criado em apenas 10 dias!</p>
+            </section>
+            <section class="card extras-long" style="background:#e0f7fa; margin-bottom:12px;">
+                <h2>Atalhos Úteis</h2>
+                <ul>
+                    <li><span class="shortcut">Ctrl + F</span> — Buscar na página</li>
+                    <li><span class="shortcut">Ctrl + S</span> — Salvar arquivo</li>
+                    <li><span class="shortcut">Ctrl + Shift + I</span> — Abrir DevTools</li>
+                </ul>
+            </section>
+          </div>
+        </section>
+        <script>
+          document.getElementById('btnAccordionExtras').onclick = function(){
+            const content = document.getElementById('accordionContentExtras');
+            content.style.display = content.style.display === 'none' ? 'block' : 'none';
+          };
+        </script>
